@@ -1,4 +1,6 @@
 ## Development of a Named Entity Recognition (NER) Prototype Using a Fine-Tuned BART Model and Gradio Framework
+### NAME: MANOJ KUMAR N
+### REGISTER NUMBER: 212225230168
 
 ### AIM:
 To design and develop a prototype application for Named Entity Recognition (NER) by leveraging a fine-tuned BART model and deploying the application using the Gradio framework for user interaction and evaluation.
@@ -28,14 +30,13 @@ Create an interactive web interface using Gradio with a text input box and a str
 from transformers import pipeline
 import gradio as gr
 
-# Load NER model
 ner_pipeline = pipeline(
     "ner",
     model="dslim/bert-base-NER",
     aggregation_strategy="simple"
 )
 
-# NER function
+
 def ner(input_text):
     output = ner_pipeline(input_text)
 
@@ -53,7 +54,7 @@ def ner(input_text):
         "entities": entities
     }
 
-# Create Gradio interface
+
 demo = gr.Interface(
     fn=ner,
     inputs=gr.Textbox(
