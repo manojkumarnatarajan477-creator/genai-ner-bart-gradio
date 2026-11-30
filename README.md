@@ -73,7 +73,7 @@ demo = gr.Interface(
     ]
 )
 
-# Launch application
+
 demo.launch(share=True)
 
 ```
